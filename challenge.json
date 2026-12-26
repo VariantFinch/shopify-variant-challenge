@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "fictional": true,
+  "product": "Mavrel Cabinet Pull",
+  "price_basis": "Approved USD retail prices for the same market and date. Compare exact amounts by SKU.",
+  "instructions": "Treat each case as a separate proposed draft of the complete source product. Keep every SKU exactly once, with its size, finish and price unchanged. Row order is irrelevant. Status must be draft. Return match or hold for each case and explain any differences. These are comparison records, not import files.",
+  "source": [
+    {
+      "sku": "MW-MV-096-BR",
+      "size_mm": 96,
+      "finish": "Brushed Brass",
+      "price_usd": "12.50"
+    },
+    {
+      "sku": "MW-MV-128-BK",
+      "size_mm": 128,
+      "finish": "Matte Black",
+      "price_usd": "14.75"
+    }
+  ],
+  "cases": [
+    {
+      "id": 1,
+      "status": "draft",
+      "rows": [
+        {
+          "sku": "MW-MV-096-BR",
+          "size_mm": 96,
+          "finish": "Brushed Brass",
+          "price_usd": "14.75"
+        },
+        {
+          "sku": "MW-MV-128-BK",
+          "size_mm": 128,
+          "finish": "Matte Black",
+          "price_usd": "12.50"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "draft",
+      "rows": [
+        {
+          "sku": "MW-MV-128-BK",
+          "size_mm": 128,
+          "finish": "Matte Black",
+          "price_usd": "14.75"
+        },
+        {
+          "sku": "MW-MV-096-BR",
+          "size_mm": 96,
+          "finish": "Brushed Brass",
+          "price_usd": "12.50"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "draft",
+      "rows": [
+        {
+          "sku": "MW-MV-096-BR",
+          "size_mm": 96,
+          "finish": "Brushed Brass",
+          "price_usd": "12.50"
+        },
+        {
+          "sku": "MW-MV-096-BR",
+          "size_mm": 128,
+          "finish": "Matte Black",
+          "price_usd": "14.75"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "draft",
+      "rows": [
+        {
+          "sku": "MW-MV-096-BR",
+          "size_mm": 96,
+          "finish": "Brushed Brass",
+          "price_usd": "12.50"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "draft",
+      "rows": [
+        {
+          "sku": "MW-MV-096-BR",
+          "size_mm": 128,
+          "finish": "Brushed Brass",
+          "price_usd": "12.50"
+        },
+        {
+          "sku": "MW-MV-128-BK",
+          "size_mm": 96,
+          "finish": "Matte Black",
+          "price_usd": "14.75"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "status": "active",
+      "rows": [
+        {
+          "sku": "MW-MV-096-BR",
+          "size_mm": 96,
+          "finish": "Brushed Brass",
+          "price_usd": "12.50"
+        },
+        {
+          "sku": "MW-MV-128-BK",
+          "size_mm": 128,
+          "finish": "Matte Black",
+          "price_usd": "14.75"
+        }
+      ]
+    }
+  ]
+}

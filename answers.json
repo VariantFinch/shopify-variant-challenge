@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "fictional": true,
+  "challenge": "https://variant-finch.bettermount128.chatgpt.site/agents/challenge.json",
+  "results": [
+    {
+      "id": 1,
+      "decision": "hold",
+      "reason": "price_swap",
+      "explanation": "The prices are reversed. The 96 mm pull should be $12.50 and the 128 mm pull $14.75. Both totals are $27.25."
+    },
+    {
+      "id": 2,
+      "decision": "match",
+      "reason": "same_values",
+      "explanation": "The rows changed order. Each SKU still has its original size, finish and price, and the product is a draft."
+    },
+    {
+      "id": 3,
+      "decision": "hold",
+      "reason": "duplicate_sku",
+      "explanation": "Both sizes use MW-MV-096-BR. The 128 mm pull needs its own code, MW-MV-128-BK."
+    },
+    {
+      "id": 4,
+      "decision": "hold",
+      "reason": "missing_variant",
+      "explanation": "Only the 96 mm pull remains. Restore the 128 mm variant before releasing the product."
+    },
+    {
+      "id": 5,
+      "decision": "hold",
+      "reason": "size_swap",
+      "explanation": "The sizes were exchanged. MW-MV-096-BR should be 96 mm and MW-MV-128-BK should be 128 mm."
+    },
+    {
+      "id": 6,
+      "decision": "hold",
+      "reason": "wrong_status",
+      "explanation": "The values match, but the product is active. The requested status is draft. Check visibility separately before import."
+    }
+  ]
+}

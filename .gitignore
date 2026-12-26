@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+submission.json
+results.json
+report.json
+prompt.txt
+.DS_Store
